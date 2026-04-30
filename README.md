@@ -2,6 +2,8 @@
 
 A lightweight CLI tool to fetch and display recent public GitHub activity for any user — directly from your terminal.
 
+Project URL: https://roadmap.sh/projects/github-user-activity
+
 ## Installation
 
 Clone the repo and install globally:
