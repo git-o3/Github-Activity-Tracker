@@ -1,0 +1,9 @@
+{
+    "name": "github-activity-tracker",
+    "version": "1.0.0",
+    "description": "CLI tool to track Github user events",
+    "bin": {
+        "gat": "./index.js"
+     },
+    "type": "module"
+}
